@@ -1,1 +1,0 @@
-# jejakkaryaku-kelas-1-padjonga-dg-ngalle
